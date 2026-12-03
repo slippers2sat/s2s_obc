@@ -187,10 +187,6 @@ When modifying board support or peripherals, document new GPIO pins, UART device
 
 ## License
 
-This repository contains Apache-licensed NuttX application sources and project-specific code. Refer to individual source headers and the upstream NuttX licensing terms for applicable license information.
+This project is open source and released under the MIT License.
 
-## Acknowledgements
-
-- Antarikchya Pratisthan Nepal
-- Apache NuttX RTOS and NuttX Apps projects
-- Satellite and CubeSat contributors involved in the S2S program
+See the [LICENSE](./LICENSE) file for details.
